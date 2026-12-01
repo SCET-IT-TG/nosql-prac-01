@@ -1,0 +1,6 @@
+// Practical 01: Create DB, Collection & Insert Documents
+// Run locally: mongosh mongodb://localhost:27017 solution.mongodb
+
+use collegeDB;
+
+// TODO: Insert documents with array fields and explicit new ObjectId() _id values
